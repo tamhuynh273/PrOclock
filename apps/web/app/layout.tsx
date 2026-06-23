@@ -11,6 +11,12 @@ const fontMono = Geist_Mono({
   variable: "--font-mono",
 })
 
+export const metadata = {
+  title: "PrOclock — Intelligent Strength Coach",
+  description:
+    "Personalized strength and Olympic lifting programming with adaptive coaching",
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{

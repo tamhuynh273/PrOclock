@@ -3,7 +3,9 @@
   "compilerOptions": {
     "paths": {
       "@/*": ["./*"],
-      "@workspace/ui/*": ["../../packages/ui/src/*"]
+      "@workspace/ui/*": ["../../packages/ui/src/*"],
+      "@workspace/coach-engine": ["../../packages/coach-engine/src/index.ts"],
+      "@workspace/coach-engine/*": ["../../packages/coach-engine/src/*"]
     },
     "plugins": [
       {
