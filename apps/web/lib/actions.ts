@@ -66,6 +66,7 @@ export async function createGoal(formData: FormData) {
     : null
   const injuryLimitations =
     (formData.get("injuryLimitations") as string) || null
+  const gender = (formData.get("gender") as string) || null
 
   const goalInput = {
     movement,
@@ -101,6 +102,7 @@ export async function createGoal(formData: FormData) {
       age,
       bodyweight,
       injury_limitations: injuryLimitations,
+      gender,
       probability: realism.probability,
       projected_pr: projected,
       start_date: startDate.toISOString().split("T")[0],
